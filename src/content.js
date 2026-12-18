@@ -131,7 +131,7 @@ const content = {
     ],
   },
   waitlist: {
-    cta: '대기자 등록하기',
+    cta: '대기자 명단에 등록하기',
     eyebrow: 'BE THE FIRST',
     title: '카공스팟 소식을 가장 먼저 만나보세요',
     description: '이메일을 등록하고 카공스팟의 시작을 기다려주세요.',
